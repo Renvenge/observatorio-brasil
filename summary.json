@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T13:45:36.530031+00:00",
+  "generated_at": "2026-11-29T13:53:58.623766+00:00",
   "contracts": 74382,
   "works": 30763,
   "political_links": {
@@ -511,7 +511,7 @@
     },
     {
       "name": "receita_qsa",
-      "checked_at": "2026-11-28T13:45:00.491347+00:00",
+      "checked_at": "2026-11-29T13:53:08.848437+00:00",
       "status": "failed",
       "message": "Atualização interrompida; última consulta preservada.",
       "metadata": {
@@ -520,7 +520,7 @@
     },
     {
       "name": "tse_2022",
-      "checked_at": "2026-11-28T13:43:36.930464+00:00",
+      "checked_at": "2026-11-29T13:51:44.658740+00:00",
       "status": "partial",
       "message": "Candidaturas não comprovam mandato atual; CPF ausente não é reconstruído.",
       "metadata": {
@@ -532,7 +532,7 @@
     },
     {
       "name": "tse_2024",
-      "checked_at": "2026-11-28T13:43:45.699746+00:00",
+      "checked_at": "2026-11-29T13:51:55.564207+00:00",
       "status": "partial",
       "message": "Candidaturas não comprovam mandato atual; CPF ausente não é reconstruído.",
       "metadata": {
@@ -544,7 +544,7 @@
     },
     {
       "name": "tse_2026",
-      "checked_at": "2026-11-28T13:43:46.777790+00:00",
+      "checked_at": "2026-11-29T13:51:56.959007+00:00",
       "status": "partial",
       "message": "Candidaturas não comprovam mandato atual; CPF ausente não é reconstruído.",
       "metadata": {
