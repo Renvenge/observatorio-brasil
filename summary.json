@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T14:15:13.738825+00:00",
+  "generated_at": "2026-12-06T14:18:43.410358+00:00",
   "contracts": 74382,
   "works": 30763,
   "political_links": {
@@ -8,52 +8,52 @@
     "parts": [
       {
         "file": "Socios0.zip",
-        "checked_at": "2026-12-05T14:12:53.396618+00:00",
+        "checked_at": "2026-12-06T14:16:54.198693+00:00",
         "rows_scanned": 10499446
       },
       {
         "file": "Socios1.zip",
-        "checked_at": "2026-12-05T14:14:24.066717+00:00",
+        "checked_at": "2026-12-06T14:18:06.941206+00:00",
         "rows_scanned": 2019150
       },
       {
         "file": "Socios2.zip",
-        "checked_at": "2026-12-05T13:55:44.011830+00:00",
+        "checked_at": "2026-12-06T14:03:12.251830+00:00",
         "rows_scanned": 2019150
       },
       {
         "file": "Socios3.zip",
-        "checked_at": "2026-12-05T13:57:13.601394+00:00",
+        "checked_at": "2026-12-06T14:04:21.754852+00:00",
         "rows_scanned": 2019150
       },
       {
         "file": "Socios4.zip",
-        "checked_at": "2026-12-05T13:58:41.276128+00:00",
+        "checked_at": "2026-12-06T14:05:33.079428+00:00",
         "rows_scanned": 2019150
       },
       {
         "file": "Socios5.zip",
-        "checked_at": "2026-12-05T14:00:07.692187+00:00",
+        "checked_at": "2026-12-06T14:06:44.806634+00:00",
         "rows_scanned": 2019150
       },
       {
         "file": "Socios6.zip",
-        "checked_at": "2026-12-05T14:01:36.577483+00:00",
+        "checked_at": "2026-12-06T14:07:53.054568+00:00",
         "rows_scanned": 2019150
       },
       {
         "file": "Socios7.zip",
-        "checked_at": "2026-12-05T14:03:04.018236+00:00",
+        "checked_at": "2026-12-06T14:09:02.778252+00:00",
         "rows_scanned": 2019150
       },
       {
         "file": "Socios8.zip",
-        "checked_at": "2026-12-05T14:04:30.347750+00:00",
+        "checked_at": "2026-12-06T14:10:14.653695+00:00",
         "rows_scanned": 2019150
       },
       {
         "file": "Socios9.zip",
-        "checked_at": "2026-12-05T14:05:59.666398+00:00",
+        "checked_at": "2026-12-06T14:11:26.387770+00:00",
         "rows_scanned": 2019150
       }
     ],
@@ -511,7 +511,7 @@
     },
     {
       "name": "receita_qsa",
-      "checked_at": "2026-12-05T14:14:24.080009+00:00",
+      "checked_at": "2026-12-06T14:18:06.953357+00:00",
       "status": "partial",
       "message": "Uma parte por ciclo; correspondências exigem investigação e não confirmam identidade.",
       "metadata": {
@@ -526,7 +526,7 @@
     },
     {
       "name": "tse_2022",
-      "checked_at": "2026-12-05T13:54:02.381877+00:00",
+      "checked_at": "2026-12-06T14:01:50.189072+00:00",
       "status": "partial",
       "message": "Candidaturas não comprovam mandato atual; CPF ausente não é reconstruído.",
       "metadata": {
@@ -538,7 +538,7 @@
     },
     {
       "name": "tse_2024",
-      "checked_at": "2026-12-05T13:54:14.179206+00:00",
+      "checked_at": "2026-12-06T14:01:59.053145+00:00",
       "status": "partial",
       "message": "Candidaturas não comprovam mandato atual; CPF ausente não é reconstruído.",
       "metadata": {
@@ -550,7 +550,7 @@
     },
     {
       "name": "tse_2026",
-      "checked_at": "2026-12-05T13:54:15.644321+00:00",
+      "checked_at": "2026-12-06T14:02:00.259509+00:00",
       "status": "partial",
       "message": "Candidaturas não comprovam mandato atual; CPF ausente não é reconstruído.",
       "metadata": {
