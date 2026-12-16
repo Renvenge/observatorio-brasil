@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T01:13:20.089470+00:00",
+  "generated_at": "2026-12-16T16:10:41.385867+00:00",
   "contracts": 74382,
   "works": 30763,
   "political_links": {
@@ -8,52 +8,52 @@
     "parts": [
       {
         "file": "Socios0.zip",
-        "checked_at": "2026-12-16T01:11:18.214311+00:00",
+        "checked_at": "2026-12-16T16:09:03.411239+00:00",
         "rows_scanned": 10650688
       },
       {
         "file": "Socios1.zip",
-        "checked_at": "2026-12-16T01:12:49.324667+00:00",
+        "checked_at": "2026-12-16T16:10:15.608117+00:00",
         "rows_scanned": 2019150
       },
       {
         "file": "Socios2.zip",
-        "checked_at": "2026-12-16T00:53:02.363612+00:00",
+        "checked_at": "2026-12-16T15:51:29.794333+00:00",
         "rows_scanned": 2019150
       },
       {
         "file": "Socios3.zip",
-        "checked_at": "2026-12-16T00:54:39.071315+00:00",
+        "checked_at": "2026-12-16T15:56:06.792305+00:00",
         "rows_scanned": 2019150
       },
       {
         "file": "Socios4.zip",
-        "checked_at": "2026-12-16T00:56:07.974450+00:00",
+        "checked_at": "2026-12-16T15:57:20.511966+00:00",
         "rows_scanned": 2019150
       },
       {
         "file": "Socios5.zip",
-        "checked_at": "2026-12-16T00:57:39.566840+00:00",
+        "checked_at": "2026-12-16T15:58:30.092588+00:00",
         "rows_scanned": 2019150
       },
       {
         "file": "Socios6.zip",
-        "checked_at": "2026-12-16T00:59:10.154913+00:00",
+        "checked_at": "2026-12-16T15:59:40.142004+00:00",
         "rows_scanned": 2019150
       },
       {
         "file": "Socios7.zip",
-        "checked_at": "2026-12-16T01:00:42.783698+00:00",
+        "checked_at": "2026-12-16T16:00:51.516745+00:00",
         "rows_scanned": 2019150
       },
       {
         "file": "Socios8.zip",
-        "checked_at": "2026-12-16T01:02:13.277658+00:00",
+        "checked_at": "2026-12-16T16:02:02.339513+00:00",
         "rows_scanned": 2019150
       },
       {
         "file": "Socios9.zip",
-        "checked_at": "2026-12-16T01:03:41.615646+00:00",
+        "checked_at": "2026-12-16T16:03:15.906006+00:00",
         "rows_scanned": 2019150
       }
     ],
@@ -511,7 +511,7 @@
     },
     {
       "name": "receita_qsa",
-      "checked_at": "2026-12-16T01:12:49.332735+00:00",
+      "checked_at": "2026-12-16T16:10:15.620543+00:00",
       "status": "partial",
       "message": "Uma parte por ciclo; correspondências exigem investigação e não confirmam identidade.",
       "metadata": {
