@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T10:35:26.365986+00:00",
+  "generated_at": "2026-12-20T22:57:32.448515+00:00",
   "contracts": 74382,
   "works": 30763,
   "political_links": {
@@ -82,6 +82,17 @@
   },
   "findings": 3609,
   "runs": [
+    {
+      "id": 22,
+      "started": "2026-12-20T21:50:41.142745+00:00",
+      "finished": "2026-12-20T21:53:48.514138+00:00",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "status": "failed",
+      "records": 0,
+      "pages": 0,
+      "error": "<urlopen error timed out>"
+    },
     {
       "id": 21,
       "started": "2026-10-12T15:46:41.429987+00:00",
@@ -317,7 +328,7 @@
   "sources": [
     {
       "name": "cgu",
-      "checked_at": "2026-10-12T16:58:10.221345+00:00",
+      "checked_at": "2026-12-20T22:57:02.971769+00:00",
       "status": "partial",
       "message": "Integração ativa; despesas limitadas à gestão informada, datas e páginas consultadas. Não abrange todos os gastos públicos.",
       "metadata": {
@@ -326,35 +337,35 @@
     },
     {
       "name": "cgu_despesas_documentos_1",
-      "checked_at": "2026-10-12T16:57:59.991533+00:00",
+      "checked_at": "2026-12-20T22:56:52.607405+00:00",
       "status": "ok",
       "message": "Documentos oficiais preservados; sem vínculo automático a contratos PNCP.",
       "metadata": {
-        "date": "2026-10-11",
+        "date": "2026-10-12",
         "phase": 1,
-        "next_page": 1,
+        "next_page": 6,
         "management": "00001"
       }
     },
     {
       "name": "cgu_despesas_documentos_2",
-      "checked_at": "2026-10-12T16:58:00.563634+00:00",
+      "checked_at": "2026-12-20T22:56:53.701295+00:00",
       "status": "ok",
       "message": "Documentos oficiais preservados; sem vínculo automático a contratos PNCP.",
       "metadata": {
-        "date": "2026-10-11",
+        "date": "2026-10-12",
         "phase": 2,
-        "next_page": 1,
+        "next_page": 2,
         "management": "00001"
       }
     },
     {
       "name": "cgu_despesas_documentos_3",
-      "checked_at": "2026-10-12T16:58:00.793177+00:00",
+      "checked_at": "2026-12-20T22:56:53.935999+00:00",
       "status": "ok",
       "message": "Documentos oficiais preservados; sem vínculo automático a contratos PNCP.",
       "metadata": {
-        "date": "2026-10-11",
+        "date": "2026-10-12",
         "phase": 3,
         "next_page": 1,
         "management": "00001"
@@ -362,42 +373,40 @@
     },
     {
       "name": "cgu_emendas_emendas",
-      "checked_at": "2026-10-12T16:58:10.220731+00:00",
+      "checked_at": "2026-12-20T22:57:02.970406+00:00",
       "status": "partial",
       "message": "Documentos oficiais preservados; sem vínculo automático a contratos PNCP.",
       "metadata": {
-        "date": "2026-10-11",
+        "date": "2026-10-12",
         "phase": null,
-        "next_page": 71,
+        "next_page": 81,
         "management": null
       }
     },
     {
       "name": "obras",
-      "checked_at": "2026-10-12T16:57:40.993777+00:00",
-      "status": "partial",
-      "message": "Varredura incremental do cadastro; paginação não é fotografia transacional.",
+      "checked_at": "2026-12-20T22:56:42.646631+00:00",
+      "status": "failed",
+      "message": "Coleta interrompida; dados anteriores preservados.",
       "metadata": {
-        "collected": 30763,
-        "total_reported": 154391,
-        "next_page": 191,
-        "scan_pass_finished": false
+        "error": "HTTPError",
+        "next_page": 191
       }
     },
     {
       "name": "obras_execucao",
-      "checked_at": "2026-10-12T16:57:59.101269+00:00",
+      "checked_at": "2026-12-20T22:56:46.300562+00:00",
       "status": "partial",
       "message": "Fila de enriquecimento por identificador oficial. Empenho, liquidado e pago são campos distintos.",
       "metadata": {
         "attempted": 10,
-        "errors": 0,
+        "errors": 40,
         "with_financial_data": 57
       }
     },
     {
       "name": "pncp_revisitas",
-      "checked_at": "2026-10-12T16:56:56.662492+00:00",
+      "checked_at": "2026-12-20T22:56:42.404547+00:00",
       "status": "partial",
       "message": "Fila rotativa de contratos já conhecidos; falhas não apagam registros anteriores.",
       "metadata": {
@@ -407,104 +416,104 @@
         "total": 74382,
         "errors": [
           {
-            "id": "00299180000154-2-000024/2025",
+            "id": "00348003000110-2-000039/2026",
             "resource": "contrato",
-            "error": "TimeoutError"
+            "error": "URLError"
           },
           {
-            "id": "00299180000154-2-000025/2025",
+            "id": "00348003000110-2-000040/2026",
             "resource": "contrato",
-            "error": "TimeoutError"
+            "error": "URLError"
           },
           {
-            "id": "00299180000154-2-000026/2025",
+            "id": "00348003000110-2-000041/2026",
             "resource": "contrato",
-            "error": "TimeoutError"
+            "error": "URLError"
           },
           {
-            "id": "00299180000154-2-000027/2025",
+            "id": "00348003000110-2-000042/2026",
             "resource": "contrato",
-            "error": "TimeoutError"
+            "error": "URLError"
           },
           {
-            "id": "00299180000154-2-000028/2025",
+            "id": "00348003000110-2-000043/2026",
             "resource": "contrato",
-            "error": "TimeoutError"
+            "error": "URLError"
           },
           {
-            "id": "00299180000154-2-000029/2025",
+            "id": "00348003000110-2-000044/2026",
             "resource": "contrato",
-            "error": "TimeoutError"
+            "error": "URLError"
           },
           {
-            "id": "00299180000154-2-000030/2025",
+            "id": "00348003000110-2-000045/2026",
             "resource": "contrato",
-            "error": "TimeoutError"
+            "error": "URLError"
           },
           {
-            "id": "00299180000154-2-000031/2025",
+            "id": "00348003000110-2-000046/2026",
             "resource": "contrato",
-            "error": "TimeoutError"
+            "error": "URLError"
           },
           {
-            "id": "00299180000154-2-000032/2025",
+            "id": "00348003000110-2-000047/2026",
             "resource": "contrato",
-            "error": "TimeoutError"
+            "error": "URLError"
           },
           {
-            "id": "00299180000154-2-000033/2025",
+            "id": "00348003000110-2-000048/2026",
             "resource": "contrato",
-            "error": "TimeoutError"
+            "error": "URLError"
           },
           {
-            "id": "00348003000110-2-000029/2026",
+            "id": "00348003000110-2-000049/2026",
             "resource": "contrato",
-            "error": "TimeoutError"
+            "error": "URLError"
           },
           {
-            "id": "00348003000110-2-000030/2026",
+            "id": "00348003000110-2-000050/2026",
             "resource": "contrato",
-            "error": "TimeoutError"
+            "error": "URLError"
           },
           {
-            "id": "00348003000110-2-000031/2026",
+            "id": "00348003000110-2-000051/2026",
             "resource": "contrato",
-            "error": "TimeoutError"
+            "error": "URLError"
           },
           {
-            "id": "00348003000110-2-000032/2026",
+            "id": "00348003000110-2-000052/2026",
             "resource": "contrato",
-            "error": "TimeoutError"
+            "error": "URLError"
           },
           {
-            "id": "00348003000110-2-000033/2026",
+            "id": "00348003000110-2-000053/2026",
             "resource": "contrato",
-            "error": "TimeoutError"
+            "error": "URLError"
           },
           {
-            "id": "00348003000110-2-000034/2026",
+            "id": "00348003000110-2-000054/2026",
             "resource": "contrato",
-            "error": "TimeoutError"
+            "error": "URLError"
           },
           {
-            "id": "00348003000110-2-000035/2026",
+            "id": "00368105000106-2-000124/2026",
             "resource": "contrato",
-            "error": "TimeoutError"
+            "error": "URLError"
           },
           {
-            "id": "00348003000110-2-000036/2026",
+            "id": "00368105000106-2-000125/2026",
             "resource": "contrato",
-            "error": "TimeoutError"
+            "error": "URLError"
           },
           {
-            "id": "00348003000110-2-000037/2026",
+            "id": "00368105000106-2-000126/2026",
             "resource": "contrato",
-            "error": "TimeoutError"
+            "error": "URLError"
           },
           {
-            "id": "00348003000110-2-000038/2026",
+            "id": "00368190000102-2-000078/2026",
             "resource": "contrato",
-            "error": "TimeoutError"
+            "error": "URLError"
           }
         ]
       }
