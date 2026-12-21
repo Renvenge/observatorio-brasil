@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T22:57:32.448515+00:00",
+  "generated_at": "2026-12-21T12:33:04.001844+00:00",
   "contracts": 74382,
   "works": 30763,
   "political_links": {
@@ -520,7 +520,7 @@
     },
     {
       "name": "receita_qsa",
-      "checked_at": "2026-12-20T10:34:56.069316+00:00",
+      "checked_at": "2026-12-21T12:32:33.073308+00:00",
       "status": "failed",
       "message": "Atualização interrompida; última consulta preservada.",
       "metadata": {
@@ -529,38 +529,29 @@
     },
     {
       "name": "tse_2022",
-      "checked_at": "2026-12-20T10:30:46.040593+00:00",
-      "status": "partial",
-      "message": "Candidaturas não comprovam mandato atual; CPF ausente não é reconstruído.",
+      "checked_at": "2026-12-21T12:28:30.228425+00:00",
+      "status": "failed",
+      "message": "Atualização interrompida; dados anteriores preservados.",
       "metadata": {
-        "rows_read": 29321,
-        "retained": 1709,
-        "usable_masks": 1709,
-        "source_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2022.zip"
+        "error": "HTTPError"
       }
     },
     {
       "name": "tse_2024",
-      "checked_at": "2026-12-20T10:30:53.113595+00:00",
-      "status": "partial",
-      "message": "Candidaturas não comprovam mandato atual; CPF ausente não é reconstruído.",
+      "checked_at": "2026-12-21T12:28:30.264287+00:00",
+      "status": "failed",
+      "message": "Atualização interrompida; dados anteriores preservados.",
       "metadata": {
-        "rows_read": 463934,
-        "retained": 69322,
-        "usable_masks": 0,
-        "source_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2024.zip"
+        "error": "HTTPError"
       }
     },
     {
       "name": "tse_2026",
-      "checked_at": "2026-12-20T10:30:53.871974+00:00",
-      "status": "partial",
-      "message": "Candidaturas não comprovam mandato atual; CPF ausente não é reconstruído.",
+      "checked_at": "2026-12-21T12:28:30.306198+00:00",
+      "status": "failed",
+      "message": "Atualização interrompida; dados anteriores preservados.",
       "metadata": {
-        "rows_read": 21017,
-        "retained": 21017,
-        "usable_masks": 21014,
-        "source_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip"
+        "error": "HTTPError"
       }
     }
   ],
