@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T12:33:04.001844+00:00",
+  "generated_at": "2026-12-22T12:19:12.056795+00:00",
   "contracts": 74382,
   "works": 30763,
   "political_links": {
@@ -520,7 +520,7 @@
     },
     {
       "name": "receita_qsa",
-      "checked_at": "2026-12-21T12:32:33.073308+00:00",
+      "checked_at": "2026-12-22T12:18:22.284911+00:00",
       "status": "failed",
       "message": "Atualização interrompida; última consulta preservada.",
       "metadata": {
@@ -529,7 +529,7 @@
     },
     {
       "name": "tse_2022",
-      "checked_at": "2026-12-21T12:28:30.228425+00:00",
+      "checked_at": "2026-12-22T12:14:17.478911+00:00",
       "status": "failed",
       "message": "Atualização interrompida; dados anteriores preservados.",
       "metadata": {
@@ -538,7 +538,7 @@
     },
     {
       "name": "tse_2024",
-      "checked_at": "2026-12-21T12:28:30.264287+00:00",
+      "checked_at": "2026-12-22T12:14:17.505730+00:00",
       "status": "failed",
       "message": "Atualização interrompida; dados anteriores preservados.",
       "metadata": {
@@ -547,7 +547,7 @@
     },
     {
       "name": "tse_2026",
-      "checked_at": "2026-12-21T12:28:30.306198+00:00",
+      "checked_at": "2026-12-22T12:14:17.527325+00:00",
       "status": "failed",
       "message": "Atualização interrompida; dados anteriores preservados.",
       "metadata": {
